@@ -1,0 +1,190 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import SectionHeading from '../../components/SectionHeading.astro';
+import CTASection from '../../components/CTASection.astro';
+import { luchiniCase } from '../../config/site';
+
+const path = `/cases/${luchiniCase.slug}`;
+const title = `Case ${luchiniCase.title}`;
+const description = 'Como a LuHao Automotive estruturou a aquisição e a gestão comercial de assinatura de veículos e frotas PJ da Luchini Chevrolet: 480 leads únicos em 3,5 meses.';
+const monthly = [
+	{ label: 'Setembro', count: 45 },
+	{ label: 'Outubro', count: 24 },
+	{ label: 'Novembro', count: 248 },
+	{ label: 'Dezembro (até 22/12)', count: 163 },
+];
+const steps = [
+	{ title: 'Geração de demanda', detail: 'Google Ads e Meta Ads com comunicação específica para assinatura e gestão de frotas corporativas.' },
+	{ title: 'Captura segmentada', detail: 'Landing pages independentes e formulários progressivos para coletar o contexto da necessidade de mobilidade.' },
+	{ title: 'Qualificação automatizada', detail: 'SDR com IA no WhatsApp para complementar os dados e identificar intenção, perfil, quantidade de veículos, prazo e quilometragem.' },
+	{ title: 'Priorização comercial', detail: 'Score automático e roteamento de oportunidades conforme o perfil e a necessidade identificada.' },
+	{ title: 'Inteligência e mensuração', detail: 'Acompanhamento de origem, investimento, volume e custo dos leads, com conciliação da base comercial.' },
+	{ title: 'CRM personalizado', detail: 'Implantação, em dezembro, de um pipeline próprio para centralizar oportunidades, próximas ações e acompanhamento comercial.' },
+];
+const channels = [
+	{ label: 'Meta Ads', count: 345 },
+	{ label: 'Google Ads', count: 37 },
+	{ label: 'Outras origens ou não identificadas', count: 98 },
+];
+---
+
+<BaseLayout title={title} description={description} path={path} type="article">
+	<section class="section-tight">
+		<div class="container">
+			<Breadcrumbs items={[{ label: 'Cases', href: '/cases' }, { label: luchiniCase.title, href: path }]} />
+			<div class="case-hero">
+				<div class="case-hero__copy">
+					<p class="eyebrow">{luchiniCase.program} · {luchiniCase.location}</p>
+					<h1 class="text-display">{luchiniCase.title}</h1>
+					<h2 class="text-h2">{luchiniCase.headline}</h2>
+					<p class="text-muted">Uma operação de aquisição integrada para assinatura de veículos e gestão de frotas corporativas, conectando mídia, qualificação e acompanhamento comercial.</p>
+					<p class="case-period">Resultados de 09/09 a 22/12/2026 · 3,5 meses de operação</p>
+				</div>
+				<dl class="case-hero__metrics" aria-label="Indicadores do case">
+					{luchiniCase.metrics.map((metric) => (
+						<div class="case-metric">
+							<dt>{metric.label}</dt>
+							<dd>{metric.value}</dd>
+						</div>
+					))}
+				</dl>
+			</div>
+		</div>
+	</section>
+
+	<section class="section-tight">
+		<div class="container case-context">
+			<article class="card case-context__item">
+				<SectionHeading eyebrow="Contexto" title="O desafio da operação B2B" />
+				<p class="text-muted">A Luchini Chevrolet, de Jundiaí (SP), desenvolve sua operação de assinatura de veículos e gestão de frotas por meio do GM Fleet. O desafio era construir uma fonte de demanda especializada para mobilidade corporativa, diferenciando a jornada de quem precisa de um veículo daquela de empresas que precisam estruturar ou ampliar uma frota.</p>
+			</article>
+			<article class="card case-context__item">
+				<SectionHeading eyebrow="Estratégia" title="Do contato à oportunidade" />
+				<p class="text-muted">Em vez de tratar a aquisição como uma campanha isolada, a LuHao estruturou jornadas específicas de comunicação e captação, automação de atendimento inicial e inteligência de dados. A evolução para um CRM personalizado passou a reunir o acompanhamento comercial em uma única estrutura.</p>
+			</article>
+		</div>
+	</section>
+
+	<section class="section">
+		<div class="container">
+			<SectionHeading eyebrow="Execução" title="Uma jornada conectada de aquisição" description="O método LuHao Drive integrado às soluções de qualificação e inteligência comercial." />
+			<ol class="case-steps">
+				{steps.map((step, index) => (
+					<li class="card case-steps__item">
+						<span class="case-steps__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+						<h3 class="text-h3">{step.title}</h3>
+						<p class="text-muted">{step.detail}</p>
+					</li>
+				))}
+			</ol>
+		</div>
+	</section>
+
+	<section class="section-tight case-results">
+		<div class="container">
+			<SectionHeading eyebrow="Resultados de aquisição" title="480 contatos únicos em 105 dias." description="Dados acumulados desde o início da veiculação até 22 de dezembro de 2026, conciliados com a base comercial." />
+			<dl class="case-totals">
+				<div class="card"><dt>Investimento em mídia</dt><dd>R$ 16.712,60</dd></div>
+				<div class="card"><dt>Leads atribuídos à mídia paga</dt><dd>382</dd></div>
+				<div class="card"><dt>Leads com score automático A ou B</dt><dd>370</dd></div>
+			</dl>
+			<div class="case-evidence">
+				<article class="card case-evidence__panel">
+					<h3 class="text-h3">Evolução da captação</h3>
+					<p class="text-small text-muted">Leads únicos por mês</p>
+					<ul class="case-bars">
+						{monthly.map((item) => (
+							<li>
+								<div class="case-bars__label"><span>{item.label}</span><strong>{item.count}</strong></div>
+								<div class="case-bars__track" aria-hidden="true"><div class="case-bars__fill" style={`width: ${item.count / 248 * 100}%`}></div></div>
+							</li>
+						))}
+					</ul>
+					<p class="text-small text-muted">Novembro marcou a ampliação do volume de captação, com destaque para a campanha Black Fleet.</p>
+				</article>
+				<article class="card case-evidence__panel">
+					<h3 class="text-h3">Origem dos leads</h3>
+					<p class="text-small text-muted">Distribuição dos 480 contatos únicos</p>
+					<div class="case-origin__track" aria-hidden="true">
+						{channels.map((channel, index) => <div class={`case-origin__segment case-origin__segment--${index}`} style={`width: ${channel.count / 480 * 100}%`}></div>)}
+					</div>
+					<ul class="case-origin__list">
+						{channels.map((channel, index) => (
+							<li><span class={`case-origin__dot case-origin__segment--${index}`} aria-hidden="true"></span><span>{channel.label}</span><strong>{channel.count}</strong></li>
+						))}
+					</ul>
+					<p class="text-small text-muted">79,6% dos contatos foram atribuídos à mídia paga após a conciliação das origens.</p>
+				</article>
+			</div>
+			<aside class="case-method text-small text-muted">
+				<h3>Como os indicadores foram apurados</h3>
+				<p>Captação deduplicada por contato, com revisão de duplicidades e recuperação de registros históricos dos formulários e do SDR. O CPL de mídia paga corresponde ao investimento de R$ 16.712,60 dividido pelos 382 leads atribuídos à mídia paga. Os 77,1% de score A ou B refletem a classificação automática de 370 dos 480 contatos, não a qualificação comercial confirmada ou a conversão em vendas. Os indicadores consideram exclusivamente o período informado e não representam garantia de desempenho futuro.</p>
+			</aside>
+		</div>
+	</section>
+
+	<section class="section-tight">
+		<div class="container case-conclusion">
+			<SectionHeading eyebrow="Aprendizados" title="Gerar demanda é apenas o começo." />
+			<p class="text-muted">O case Luchini demonstra a evolução da geração de leads para uma estrutura integrada: campanhas, captura, atendimento inicial, priorização, rastreabilidade e acompanhamento de oportunidades. O CRM oferece a base para acompanhar as próximas etapas comerciais e medir a evolução dos resultados com maior consistência.</p>
+			<div class="case-links">
+				<a class="btn btn-secondary" href="/produtos/drive">Conhecer o LuHao Drive</a>
+				<a class="btn btn-secondary" href="/produtos/qualification">Conhecer o LuHao Qualification</a>
+				<a class="btn btn-secondary" href="/produtos/intelligence">Conhecer o LuHao Intelligence</a>
+			</div>
+			<a href="/cases">← Ver todos os cases</a>
+		</div>
+	</section>
+
+	<CTASection
+		title="Quer estruturar a aquisição de assinatura e frotas da sua operação?"
+		whatsappMessage="Olá! Vi o case Luchini Chevrolet + GM Fleet e quero conhecer as soluções da LuHao Automotive."
+		secondaryHref="/produtos/drive"
+		secondaryLabel="Conhecer o LuHao Drive"
+	/>
+</BaseLayout>
+
+<style>
+	.case-hero { display: grid; gap: 2rem; padding: clamp(1.5rem, 4vw, 3.5rem); border: 1px solid var(--color-border); border-radius: var(--radius-lg); background: radial-gradient(circle at 98% 0%, rgba(37, 214, 255, .12), transparent 45%), linear-gradient(120deg, #071a3c, #030b1e); }
+	.case-hero__copy { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+	.case-hero__copy h2 { color: var(--color-text); font-weight: 550; }
+	.case-period { font-size: .85rem; color: var(--color-muted, var(--color-text-muted)); }
+	.case-hero__metrics { display: grid; gap: .75rem; margin: 0; }
+	.case-metric { display: flex; flex-direction: column; gap: .2rem; padding: 1rem 1.25rem; border-radius: var(--radius-md); background: rgba(6,30,79,.65); border: 1px solid var(--color-border); }
+	.case-metric dt, .case-totals dt { font-size: .9rem; color: var(--color-text-muted); line-height: 1.35; }
+	.case-metric dd, .case-totals dd { margin: 0; color: var(--color-accent); font-weight: 700; font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.18; letter-spacing: -.035em; }
+	.case-context, .case-steps, .case-totals, .case-evidence { display: grid; gap: 1rem; }
+	.case-context__item, .case-steps__item, .case-totals > div, .case-evidence__panel { padding: clamp(1.25rem, 3vw, 2rem); min-width: 0; }
+	.case-context__item { display: flex; flex-direction: column; gap: 1rem; }
+	.case-steps__item { display: flex; flex-direction: column; gap: .75rem; }
+	.case-steps__number { color: var(--color-accent-secondary); font-size: .8rem; font-weight: 700; letter-spacing: .1em; }
+	.case-results { background: linear-gradient(180deg, rgba(6,30,79,.34), transparent); }
+	.case-totals { margin: 0 0 1rem; }
+	.case-totals dd { margin-top: .6rem; font-size: clamp(1.8rem, 3vw, 2.65rem); }
+	.case-evidence__panel { display: flex; flex-direction: column; gap: .8rem; }
+	.case-bars { display: grid; gap: .8rem; margin: .5rem 0; }
+	.case-bars__label { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; font-size: .9rem; }
+	.case-bars__track, .case-origin__track { background: rgba(255,255,255,.09); border-radius: 6px; height: 12px; overflow: hidden; }
+	.case-bars__fill { height: 100%; background: var(--color-accent); border-radius: inherit; }
+	.case-origin__track { display: flex; height: 24px; margin: .7rem 0; }
+	.case-origin__segment--0 { background: var(--color-accent); }
+	.case-origin__segment--1 { background: var(--color-accent-secondary); }
+	.case-origin__segment--2 { background: #8393b4; }
+	.case-origin__list { display: grid; gap: .55rem; margin-bottom: .5rem; }
+	.case-origin__list li { display: grid; grid-template-columns: .75rem 1fr auto; gap: .65rem; align-items: center; font-size: .9rem; }
+	.case-origin__dot { width: .7rem; height: .7rem; border-radius: 3px; }
+	.case-method { padding: 1.5rem 0 0; max-width: 850px; }
+	.case-method h3 { color: var(--color-text); font-size: 1rem; margin-bottom: .5rem; }
+	.case-conclusion { max-width: 900px; display: flex; flex-direction: column; gap: 1.25rem; align-items: flex-start; }
+	.case-links { display: flex; flex-wrap: wrap; gap: .65rem; }
+	@media (min-width: 700px) {
+		.case-context, .case-evidence { grid-template-columns: repeat(2, minmax(0,1fr)); }
+		.case-steps { grid-template-columns: repeat(2, minmax(0,1fr)); }
+		.case-totals { grid-template-columns: repeat(3, minmax(0,1fr)); }
+	}
+	@media (min-width: 960px) {
+		.case-hero { grid-template-columns: 1.3fr 1fr; align-items: center; }
+		.case-steps { grid-template-columns: repeat(3, minmax(0,1fr)); }
+	}
+</style>

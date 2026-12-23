@@ -162,3 +162,23 @@ export const savolCase = {
 	],
 	headline: 'Um método criado para assinatura. Validado na prática.',
 };
+
+// Recorte fechado e auditado da operação Luchini: 09/09 a 22/12/2026.
+// Score automático não equivale a qualificação comercial nem a venda.
+export const luchiniCase = {
+	slug: 'luchini-gm-fleet',
+	title: 'Luchini Chevrolet + GM Fleet',
+	client: 'Luchini Chevrolet',
+	program: 'GM Fleet',
+	location: 'Jundiaí, SP',
+	period: '09/09 a 22/12/2026',
+	summary: 'Assinatura de veículos e gestão de frotas PJ: campanhas, páginas segmentadas, qualificação automatizada e evolução para um CRM personalizado.',
+	metrics: [
+		{ label: 'Leads únicos captados', value: '480' },
+		{ label: 'CPL de mídia paga', value: 'R$ 43,75' },
+		{ label: 'Score automático A ou B', value: '77,1%' },
+	],
+	headline: 'Da geração de demanda à gestão comercial.',
+};
+
+export const automotiveCases = [savolCase, luchiniCase];

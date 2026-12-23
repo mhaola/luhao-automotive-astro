@@ -1,21 +1,24 @@
 ---
 import Metrics from './Metrics.astro';
 import { savolCase } from '../config/site';
+
+interface Props { caseStudy?: typeof savolCase; }
+const { caseStudy = savolCase } = Astro.props;
 ---
 
 <section class="case-highlight section-tight">
 	<div class="container case-highlight__inner card">
 		<div class="case-highlight__content">
 			<p class="eyebrow">Case em destaque</p>
-			<h2 class="text-h2">{savolCase.headline}</h2>
+			<h2 class="text-h2">{caseStudy.headline}</h2>
 			<p class="text-muted">
-				{savolCase.title} — {savolCase.location}. {savolCase.summary}
+				{caseStudy.title} — {caseStudy.location}. {caseStudy.summary}
 			</p>
-			<a href={`/cases/${savolCase.slug}`} class="btn btn-secondary">Conheça o case</a>
+			<a href={`/cases/${caseStudy.slug}`} class="btn btn-secondary">Conheça o case {caseStudy.client}</a>
 		</div>
 		<div class="case-highlight__metrics">
-			<Metrics metrics={savolCase.metrics} />
-			<p class="text-small text-muted">{savolCase.period}</p>
+			<Metrics metrics={caseStudy.metrics} />
+			<p class="text-small text-muted">{caseStudy.period}</p>
 		</div>
 	</div>
 </section>

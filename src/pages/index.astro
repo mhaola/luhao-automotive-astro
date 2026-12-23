@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { productList, savolCase, whatsappLink } from '../config/site';
+import { productList, automotiveCases, whatsappLink } from '../config/site';
 
 const pageTitle = 'LuHao Automotive | Aquisição automotiva da mídia ao resultado';
 const pageDescription =
@@ -156,27 +156,38 @@ const whatsappHref = whatsappLink('Olá! Quero entender como a LuHao Automotive 
 	</section>
 
 	<section class="section home-case">
-		<div class="container home-case__card">
-			<div class="home-case__copy">
-				<p class="eyebrow">Case em destaque · LuHao Drive</p>
-				<h2>{savolCase.headline}</h2>
-				<p>{savolCase.title} — {savolCase.location}. {savolCase.summary}</p>
-				<a href={`/cases/${savolCase.slug}`} class="btn btn-secondary">Conheça o case</a>
+		<div class="container">
+			<div class="home-section-heading">
+				<p class="eyebrow">Cases</p>
+				<h2>Resultados de operações reais.</h2>
 			</div>
-			<dl class="home-case__metrics">
-				{
-					savolCase.metrics.map((metric) => (
-						<div>
-							<dt>{metric.label}</dt>
-							<dd>{metric.value}</dd>
+			<div class="home-case__list">
+				{automotiveCases.map((caseStudy) => (
+					<div class="home-case__card">
+						<div class="home-case__copy">
+							<p class="eyebrow">{caseStudy.program} · LuHao Drive</p>
+							<h3>{caseStudy.headline}</h3>
+							<p>{caseStudy.title} — {caseStudy.location}. {caseStudy.summary}</p>
+							<a href={`/cases/${caseStudy.slug}`} class="btn btn-secondary">Conheça o case {caseStudy.client}</a>
 						</div>
-					))
-				}
-				<div>
-					<dt>Período</dt>
-					<dd class="home-case__period">{savolCase.period}</dd>
-				</div>
-			</dl>
+						<dl class="home-case__metrics">
+							{
+								caseStudy.metrics.map((metric) => (
+									<div>
+										<dt>{metric.label}</dt>
+										<dd>{metric.value}</dd>
+									</div>
+								))
+							}
+							<div>
+								<dt>Período</dt>
+								<dd class="home-case__period">{caseStudy.period}</dd>
+							</div>
+						</dl>
+					</div>
+				))}
+			</div>
+			<a href="/cases" class="home-text-link">Ver todos os cases <span>→</span></a>
 		</div>
 	</section>
 
@@ -247,7 +258,7 @@ const whatsappHref = whatsappLink('Olá! Quero entender como a LuHao Automotive 
 	.home-hero h1,
 	.home-section-heading h2,
 	.drive-engine h2,
-	.home-case h2,
+	.home-case h3,
 	.home-closing h2 {
 		letter-spacing: -0.045em;
 	}
@@ -586,10 +597,15 @@ const whatsappHref = whatsappLink('Olá! Quero entender como a LuHao Automotive 
 		background: var(--color-bg);
 	}
 
+	.home-case__list {
+		display: grid;
+		gap: 1.25rem;
+	}
+
 	.home-case__card {
 		display: grid;
 		grid-template-columns: 1.1fr 0.9fr;
-		min-height: 510px;
+		min-height: 380px;
 		padding-inline: 0;
 		border: 1px solid var(--color-border);
 		border-radius: var(--radius-lg);
@@ -603,10 +619,10 @@ const whatsappHref = whatsappLink('Olá! Quero entender como a LuHao Automotive 
 		padding: clamp(2.2rem, 5vw, 4rem);
 	}
 
-	.home-case__copy h2 {
+	.home-case__copy h3 {
 		max-width: 690px;
 		margin-top: 0.85rem;
-		font-size: clamp(2.5rem, 4.5vw, 4.3rem);
+		font-size: clamp(2rem, 3.4vw, 3.3rem);
 		line-height: 1;
 	}
 
@@ -650,7 +666,7 @@ const whatsappHref = whatsappLink('Olá! Quero entender como a LuHao Automotive 
 
 	.home-case__metrics dd {
 		margin: 0.4rem 0 0;
-		font-size: clamp(2rem, 4vw, 3.7rem);
+		font-size: clamp(1.8rem, 3.3vw, 3.2rem);
 		font-weight: 700;
 		letter-spacing: -0.05em;
 		line-height: 1;

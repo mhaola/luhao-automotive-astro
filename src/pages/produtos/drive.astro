@@ -6,7 +6,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import CaseHighlight from '../../components/CaseHighlight.astro';
 import CTASection from '../../components/CTASection.astro';
 import FAQ from '../../components/FAQ.astro';
-import { products } from '../../config/site';
+import { products, luchiniCase } from '../../config/site';
 
 const product = products.drive;
 
@@ -88,7 +88,7 @@ const serviceSchema = {
 		title={title}
 		subheadline={description}
 		primaryCta={{ label: product.cta, href: '/contato' }}
-		secondaryCta={{ label: 'Ver o case Savol', href: '/cases/savol-sign-drive' }}
+		secondaryCta={{ label: 'Ver os cases', href: '/cases' }}
 	/>
 
 	<section class="section-tight">
@@ -164,6 +164,7 @@ const serviceSchema = {
 	</section>
 
 	<CaseHighlight />
+	<CaseHighlight caseStudy={luchiniCase} />
 
 	<FAQ items={faqItems} />
 

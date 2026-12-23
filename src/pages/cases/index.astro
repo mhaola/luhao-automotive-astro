@@ -4,7 +4,7 @@ import SectionHeading from '../../components/SectionHeading.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Metrics from '../../components/Metrics.astro';
 import CTASection from '../../components/CTASection.astro';
-import { savolCase } from '../../config/site';
+import { automotiveCases } from '../../config/site';
 
 const title = 'Cases';
 const description = 'Resultados comerciais gerados pela LuHao Automotive em operações reais de assinatura, vendas e pós-venda.';
@@ -20,27 +20,33 @@ const description = 'Resultados comerciais gerados pela LuHao Automotive em oper
 				description="Cada case reflete uma operação específica — com contexto, estratégia e métricas reais, sem extrapolações."
 			/>
 
-			<a href={`/cases/${savolCase.slug}`} class="case-card card">
-				<div class="case-card__content">
-					<p class="eyebrow">{savolCase.program}</p>
-					<h2 class="text-h3">{savolCase.title}</h2>
-					<p class="text-muted">{savolCase.location} · {savolCase.period}</p>
-					<span class="case-card__link">Ver o case completo →</span>
-				</div>
-				<div class="case-card__metrics">
-					<Metrics metrics={savolCase.metrics} />
-				</div>
-			</a>
+			<div class="case-list">
+				{automotiveCases.map((caseStudy) => (
+					<a href={`/cases/${caseStudy.slug}`} class="case-card card">
+						<div class="case-card__content">
+							<p class="eyebrow">{caseStudy.program}</p>
+							<h2 class="text-h3">{caseStudy.title}</h2>
+							<p class="text-muted">{caseStudy.location} · {caseStudy.period}</p>
+							<span class="case-card__link">Ver o case completo →</span>
+						</div>
+						<div class="case-card__metrics">
+							<Metrics metrics={caseStudy.metrics} />
+						</div>
+					</a>
+				))}
+			</div>
 		</div>
 	</section>
 
 	<CTASection
-		title="Quer resultados como esse na sua operação?"
-		whatsappMessage="Olá! Vi o case Savol e quero saber mais sobre as soluções da LuHao Automotive."
+		title="Quer estruturar a aquisição da sua operação?"
+		whatsappMessage="Olá! Vi os cases da LuHao Automotive e quero conhecer as soluções para minha operação."
 	/>
 </BaseLayout>
 
 <style>
+	.case-list { display: grid; gap: var(--space-5); }
+
 	.case-card {
 		display: flex;
 		flex-direction: column;
