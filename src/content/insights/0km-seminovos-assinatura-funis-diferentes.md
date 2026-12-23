@@ -7,6 +7,8 @@ tags: ["assinatura", "0 km", "seminovos", "funil de vendas"]
 author: "LuHao Automotive"
 draft: false
 featured: true
+featuredImage: "/images/insights/0km-seminovos-assinatura-funis-diferentes.jpg"
+featuredImageAlt: "Três caminhos coloridos no showroom levam a um carro 0 km, um seminovo e um SUV com malas de viagem"
 ---
 
 Uma concessionária que vende 0 km, seminovos e assinatura ao mesmo tempo frequentemente comete o mesmo erro: tratar as três ofertas com a mesma campanha, a mesma página e o mesmo formulário. O resultado costuma ser leads confusos sobre o que estão pedindo, e um time comercial gastando tempo para entender a real intenção de cada contato.

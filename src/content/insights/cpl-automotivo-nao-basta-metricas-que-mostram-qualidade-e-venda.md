@@ -17,6 +17,8 @@ tags:
 author: "LuHao Automotive"
 draft: false
 featured: false
+featuredImage: "/images/insights/cpl-automotivo-nao-basta-metricas-que-mostram-qualidade-e-venda.jpg"
+featuredImageAlt: "Casal recebe a chave do carro na concessionária enquanto uma multidão desfocada passa do lado de fora"
 ---
 
 ## Por que o CPL automotivo não é suficiente para avaliar a performance das campanhas

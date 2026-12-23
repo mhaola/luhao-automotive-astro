@@ -6,6 +6,8 @@ category: "Qualificação"
 tags: ["qualificação de leads", "whatsapp", "atendimento comercial"]
 author: "LuHao Automotive"
 draft: false
+featuredImage: "/images/insights/o-que-qualificar-antes-de-entregar-lead-ao-vendedor.jpg"
+featuredImageAlt: "Atendente entrega ao vendedor uma bandeja organizada com miniatura de carro, chave, agenda e cartão"
 ---
 
 Um dos maiores desperdícios em operações de marketing automotivo é gerar um bom volume de leads e entregar todos eles, sem nenhum filtro, direto para o time comercial. O vendedor perde tempo tentando entender o que cada contato realmente quer, e leads com real intenção de compra competem por atenção com contatos que só estavam pesquisando.

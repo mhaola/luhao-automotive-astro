@@ -6,6 +6,8 @@ category: "Pós-venda"
 tags: ["pós-venda", "oficina", "agendamentos", "fidelização"]
 author: "LuHao Automotive"
 draft: false
+featuredImage: "/images/insights/demanda-para-pos-venda-concessionaria.jpg"
+featuredImageAlt: "Técnico orienta a entrada de um carro na oficina vazia, com outros veículos chegando em seguida"
 ---
 
 Muitas concessionárias investem pesado em marketing para vender veículos, mas tratam o pós-venda como um departamento que "já tem cliente garantido" — a base de quem já comprou ali. Na prática, essa base não retorna sozinha, e a capacidade ociosa da oficina é receita que deixa de acontecer todo mês.

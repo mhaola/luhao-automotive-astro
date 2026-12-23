@@ -16,6 +16,8 @@ tags:
 author: "LuHao Automotive"
 draft: false
 featured: false
+featuredImage: "/images/insights/jornada-digital-para-venda-de-veiculos-do-anuncio-ao-vendedor.jpg"
+featuredImageAlt: "Faixa magenta liga a tela do celular a um carro e à mão do vendedor com a chave"
 ---
 
 ## Desafios na jornada digital para venda de veículos em concessionárias
