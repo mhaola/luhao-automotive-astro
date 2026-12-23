@@ -17,7 +17,7 @@ tags:
 author: "LuHao Automotive"
 draft: false
 featured: false
-featuredImage: "/images/insights/dashboard-leads-automotivos.png"
+featuredImage: "/images/insights/dashboard-leads-automotivos.jpg"
 featuredImageAlt: "Mesa de escritório corporativo com tela mostrando dashboard genérico de dados automotivos, mãos interagindo com teclado, ambiente moderno e clean com detalhes sutis de automóvel ao fundo"
 ---
 

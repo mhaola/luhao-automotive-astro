@@ -12,7 +12,7 @@ tags:
 author: "LuHao Automotive"
 draft: false
 featured: false
-featuredImage: "/images/insights/lead-de-carro-0-km-perguntas-para-identificar-compra-real.png"
+featuredImage: "/images/insights/lead-de-carro-0-km-perguntas-para-identificar-compra-real.jpg"
 featuredImageAlt: "Consultor comercial em concessionária moderna interagindo com cliente enquanto analisa informações em tablet, com carro 0 km em destaque ao fundo, simbolizando qualificação de leads automotivos."
 ---
 

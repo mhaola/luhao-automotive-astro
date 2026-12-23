@@ -11,7 +11,7 @@ tags:
 author: "LuHao Automotive"
 draft: false
 featured: false
-featuredImage: "/images/insights/como-gerar-leads-para-concessionarias-sem-depender-so-dos-portais.png"
+featuredImage: "/images/insights/como-gerar-leads-para-concessionarias-sem-depender-so-dos-portais.jpg"
 featuredImageAlt: "Imagem editorial premium com silhuetas desfocadas de veículos em pátio de concessionária e gráficos abstratos de funil de conversão"
 ---
 

@@ -15,7 +15,7 @@ tags:
 author: "LuHao Automotive"
 draft: false
 featured: false
-featuredImage: "/images/insights/origem-do-lead-x-venda-como-atribuir-receita-no-varejo-automotivo.png"
+featuredImage: "/images/insights/origem-do-lead-x-venda-como-atribuir-receita-no-varejo-automotivo.jpg"
 featuredImageAlt: "Gestores comerciais em sala de reunião moderna analisando dados de atribuição de receita em tablets e laptops, com carros contemporâneos desfocados ao fundo, simbolizando integração entre marketing e vendas no varejo automotivo"
 ---
 

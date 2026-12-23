@@ -37,7 +37,7 @@ Para superar as limitações do CPL, gestores devem incorporar métricas que ref
 
 - **Tempo médio para fechamento de venda:** indica a agilidade com que os leads qualificados se convertem em clientes, permitindo identificar gargalos e otimizar processos.
 
-- **Índice de leads qualificados (SQL - Sales Qualified Leads):** mede a quantidade e proporção de leads que atendem aos critérios comerciais definidos, como perfil socioeconômico, interesse real no produto e capacidade de compra.
+- **Índice de leads qualificados (SQL - Sales Qualified Leads):** mede a quantidade e proporção de leads que atendem aos critérios comerciais definidos, como região atendida, interesse real no produto e prazo de compra.
 
 - **Engajamento e perfil do lead:** análise de interações, como abertura de e-mails, visitas ao site e respostas a contatos, que ajudam a identificar o interesse genuíno e a maturidade do lead.
 

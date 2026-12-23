@@ -19,7 +19,7 @@ tags:
 author: "LuHao Automotive"
 draft: false
 featured: false
-featuredImage: "/images/insights/campanhas-para-seminovos-como-anunciar-estoque-sem-desperdicar-midia.png"
+featuredImage: "/images/insights/campanhas-para-seminovos-como-anunciar-estoque-sem-desperdicar-midia.jpg"
 featuredImageAlt: "Profissional em showroom moderno de seminovos analisando dados de campanhas digitais em tablet, com veículos alinhados ao fundo e painel digital estilizado, transmitindo gestão eficiente e tecnologia aplicada ao setor automotivo."
 ---
 

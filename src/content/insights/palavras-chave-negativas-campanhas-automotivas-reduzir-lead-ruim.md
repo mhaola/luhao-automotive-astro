@@ -15,7 +15,7 @@ tags:
 author: "LuHao Automotive"
 draft: false
 featured: false
-featuredImage: "/images/insights/palavras-chave-negativas-campanhas-automotivas-reduzir-lead-ruim.png"
+featuredImage: "/images/insights/palavras-chave-negativas-campanhas-automotivas-reduzir-lead-ruim.jpg"
 featuredImageAlt: "Profissionais em escritório moderno analisando dados de campanhas digitais automotivas em tela de computador, com gráficos e filtros aplicados para otimização de leads."
 ---
 

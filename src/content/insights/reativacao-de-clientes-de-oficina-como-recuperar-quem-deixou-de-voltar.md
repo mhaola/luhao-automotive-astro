@@ -17,7 +17,7 @@ tags:
 author: "LuHao Automotive"
 draft: false
 featured: false
-featuredImage: "/images/insights/reativacao-de-clientes-de-oficina-como-recuperar-quem-deixou-de-voltar.png"
+featuredImage: "/images/insights/reativacao-de-clientes-de-oficina-como-recuperar-quem-deixou-de-voltar.jpg"
 featuredImageAlt: "Gestor automotivo analisando dados em tablet dentro de oficina moderna com carro ao fundo, simbolizando reativação de clientes e gestão estratégica"
 ---
 

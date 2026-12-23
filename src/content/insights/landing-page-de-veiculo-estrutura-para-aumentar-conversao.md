@@ -16,7 +16,7 @@ tags:
 author: "LuHao Automotive"
 draft: false
 featured: false
-featuredImage: "/images/insights/landing-page-de-veiculo-estrutura-para-aumentar-conversao.png"
+featuredImage: "/images/insights/landing-page-de-veiculo-estrutura-para-aumentar-conversao.jpg"
 featuredImageAlt: "Dispositivo digital exibindo landing page de veículo otimizada em ambiente de concessionária moderna, com automóvel contemporâneo ao fundo e mãos interagindo com a tela."
 ---
 

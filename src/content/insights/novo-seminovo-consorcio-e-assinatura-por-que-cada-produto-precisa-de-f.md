@@ -18,7 +18,7 @@ tags:
 author: "LuHao Automotive"
 draft: false
 featured: false
-featuredImage: "/images/insights/novo-seminovo-consorcio-e-assinatura-por-que-cada-produto-precisa-de-f.png"
+featuredImage: "/images/insights/novo-seminovo-consorcio-e-assinatura-por-que-cada-produto-precisa-de-f.jpg"
 featuredImageAlt: "Profissionais de vendas e marketing em ambiente corporativo automotivo moderno analisando dados em dispositivos digitais, com veículos estilizados ao fundo representando diferentes produtos automotivos."
 ---
 

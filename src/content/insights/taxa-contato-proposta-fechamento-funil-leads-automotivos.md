@@ -17,7 +17,7 @@ tags:
 author: "LuHao Automotive"
 draft: false
 featured: false
-featuredImage: "/images/insights/taxa-contato-proposta-fechamento-funil-leads-automotivos.png"
+featuredImage: "/images/insights/taxa-contato-proposta-fechamento-funil-leads-automotivos.jpg"
 featuredImageAlt: "Professional automotive sales consultant analyzing abstract lead funnel data on digital devices in a modern dealership showroom with a neutralized unbranded vehicle in the background."
 ---
 

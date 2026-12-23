@@ -15,7 +15,7 @@ tags:
 author: "LuHao Automotive"
 draft: false
 featured: false
-featuredImage: "/images/insights/lead-duplicado-invalido-fora-da-regiao-o-que-nao-deve-contar-como-oportunidade.png"
+featuredImage: "/images/insights/lead-duplicado-invalido-fora-da-regiao-o-que-nao-deve-contar-como-oportunidade.jpg"
 featuredImageAlt: "Profissional analisando dados de leads automotivos em computador em ambiente corporativo moderno, destacando filtragem e qualificação para eficiência comercial."
 ---
 

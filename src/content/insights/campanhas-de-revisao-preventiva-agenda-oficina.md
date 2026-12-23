@@ -16,7 +16,7 @@ tags:
 author: "LuHao Automotive"
 draft: false
 featured: false
-featuredImage: "/images/insights/campanhas-de-revisao-preventiva-agenda-oficina.png"
+featuredImage: "/images/insights/campanhas-de-revisao-preventiva-agenda-oficina.jpg"
 featuredImageAlt: "Profissional automotivo consultando tela digital com gráficos abstratos em ambiente de oficina contemporânea, com veículo genérico ao fundo, simbolizando gestão de dados para campanhas de revisão preventiva."
 ---
 
